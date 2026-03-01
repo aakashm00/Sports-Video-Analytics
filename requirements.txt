@@ -1,0 +1,4 @@
+SoccerNet==0.1.62
+ultralytics==8.4.19
+opencv-python
+tqdm

@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ultralytics / training outputs
+runs/
+yolov8*.pt
+*.onnx
+
+# Big datasets + temp
+data/SoccerNet/
+data/*_tmp_frames/
+data/snv3_yolo_mvp/images/
+data/snv3_yolo_mvp/labels/
+data/snv3_yolo_mvp/**/*.cache
